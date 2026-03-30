@@ -1,0 +1,10 @@
+fecha,zona,plataforma,item,precio_item,tiempo_entrega,status,disponibilidad
+2026-03-30 14:00,Polanco (Alta Densidad),Uber Eats,Cuarto de Libra,$179.00,25 min,Success,Abierto
+2026-03-30 14:00,Polanco (Alta Densidad),Rappi,Cuarto de Libra,$179.00,20 min,Success,Abierto
+2026-03-30 14:00,Polanco (Alta Densidad),DiDi Food,Cuarto de Libra,None,N/A,Failed,Cerrado
+2026-03-30 14:05,Roma Norte (Gastronómica),Uber Eats,Cuarto de Libra,$175.00,30 min,Success,Abierto
+2026-03-30 14:05,Roma Norte (Gastronómica),Rappi,Cuarto de Libra,$20.00,15 min,Success,Abierto
+2026-03-30 14:05,Roma Norte (Gastronómica),DiDi Food,Cuarto de Libra,None,N/A,Failed,Cerrado
+2026-03-30 14:10,División del Norte (Avenida),Uber Eats,Cuarto de Libra,$182.00,35 min,Success,Abierto
+2026-03-30 14:10,División del Norte (Avenida),Rappi,Cuarto de Libra,$182.00,35 min,Success,Abierto
+2026-03-30 14:10,División del Norte (Avenida),DiDi Food,Cuarto de Libra,None,N/A,Failed,Cerrado

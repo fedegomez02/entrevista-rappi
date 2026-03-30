@@ -1,0 +1,7 @@
+fecha,zona,plataforma,item,precio_item,tiempo_entrega,disponibilidad,status
+2026-03-30 18:26,"Polanco, CDMX",Uber Eats,Cuarto de Libra,$179.00,N/A,Abierto,Success
+2026-03-30 18:27,"Polanco, CDMX",Rappi,Cuarto de Libra,$199.00,24 min,Abierto,Success
+2026-03-30 18:27,"Polanco, CDMX",DiDi Food,Cuarto de Libra,N/A,N/A,Abierto,Failed
+2026-03-30 18:27,"Centro, Guadalajara",Uber Eats,Cuarto de Libra,$180.00,N/A,Abierto,Success
+2026-03-30 18:28,"Centro, Guadalajara",Rappi,Cuarto de Libra,$160.00,35 min,Abierto,Success
+2026-03-30 18:28,"Centro, Guadalajara",DiDi Food,Cuarto de Libra,N/A,N/A,Abierto,Failed
